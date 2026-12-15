@@ -1,23 +1,27 @@
----
-name: User Stories
-about: This Template is for creating user stories
-title: ''
-labels: ''
-assignees: ''
+## User Story: [Title]
 
----
+**As a** [role]
 
-**As a** [role]  
- **I need** [function]  
- **So that** [benefit]  
+**I need** [function]
 
- ### Details and Assumptions
- * [document what you know]
+**So that** [benefit]
 
- ### Acceptance Criteria  
+### Details and Assumptions
+* [Business rules]
+* [Dependencies]
+* [Constraints]
 
- ```gherkin
- Given [some context]
- When [certain action is taken]
- Then [the outcome of action is observed]
- ```
+### Acceptance Criteria
+
+```gherkin
+Scenario: [Expected behaviour]
+  Given [context]
+  When [action]
+  Then [observable outcome]
+```
+
+### Priority
+[High / Medium / Low]
+
+### Story Points
+[Estimate during backlog refinement]
